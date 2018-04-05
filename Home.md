@@ -1,4 +1,4 @@
-# Api reference
+# API reference
 All requests to the API is http POST reqiest with JSPN body. Firstly you need get API KEY from your comining.io account ptofile. 
 Request url format is http://api.comining.io/?key=[YOUR_API_KEY]
 
@@ -14,5 +14,15 @@ Response JSON format
 	`}`
 `}`
 
-## # Available Methods
+## Available Methods
+
+* account_login
+* coins_list
+* workers_summary
+* workers_hashrate
+* workers_list
+* workers_mining
+* change_mining
+* mining_list
+* blocks_list
 
