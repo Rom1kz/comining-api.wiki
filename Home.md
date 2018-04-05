@@ -16,7 +16,7 @@ Response JSON format
 
 ## Available Methods
 
-* account_login
+* [account_login](https://github.com/Rom1kz/comining-api/wiki/Account-Login)
 * coins_list
 * workers_summary
 * workers_hashrate
