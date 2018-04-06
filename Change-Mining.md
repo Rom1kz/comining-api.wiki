@@ -10,7 +10,7 @@ Request JSON message:
 	"mining": "WORKER_UINIQ"	
 }
 ```
-* **workers**- list of worker uniq (you can get it from [workers_list](https://github.com/Rom1kz/comining-api/wiki/Workers-List))
+* **workers**- list of workers uniq (you can get it from [workers_list](https://github.com/Rom1kz/comining-api/wiki/Workers-List))
 * **mining**- identificator of mining configuration (you can get it from [mining_list](https://github.com/Rom1kz/comining-api/wiki/Mining-List))
 
 
