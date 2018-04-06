@@ -24,7 +24,7 @@ Response JSON format
 
 * [coins_list](https://github.com/Rom1kz/comining-api/wiki/Coins-List)
 * [workers_summary](https://github.com/Rom1kz/comining-api/wiki/Workers-Summary)
-* workers_hashrate
+* [workers_hashrate](https://github.com/Rom1kz/comining-api/wiki/_new)
 * workers_list
 * workers_mining
 * change_mining
