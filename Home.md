@@ -23,11 +23,10 @@ Response JSON format
 ## Available Methods
 
 * [coins_list](https://github.com/Rom1kz/comining-api/wiki/Coins-List)
+* blocks_list
 * [workers_summary](https://github.com/Rom1kz/comining-api/wiki/Workers-Summary)
 * [workers_hashrate](https://github.com/Rom1kz/comining-api/wiki/_new)
 * [workers_list](https://github.com/Rom1kz/comining-api/wiki/Workers-List)
-* workers_mining
-* change_mining
 * mining_list
-* blocks_list
+* change_mining
 
