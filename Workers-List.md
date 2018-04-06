@@ -1,6 +1,6 @@
 # Workers List
 
-Disaplay all workers for your account, registered on pool
+Disaplay all workers for your account, registered on the pool
 
 Request JSON message:
 ```
@@ -51,4 +51,4 @@ Response JSON message example:
 ```
 
 * **uniq**- unique worker identificator on pool
-* **miningUniq**- identificator of mining configuration
+* **miningUniq**- identificator of mining configuration (you can get it from * [mining_list](https://github.com/Rom1kz/comining-api/wiki/Mining-List))
