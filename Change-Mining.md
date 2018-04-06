@@ -6,7 +6,7 @@ Request JSON message:
 ```
 {
 	"method":"change_mining",
-	"workers": ["WORKER_UINIQ_1", "WORKER_UINIQ_2",...., "WORKER_UINIQ_N"],
+	"workers": ["WORKER_UNIQ_1", "WORKER_UNIQ_2",...., "WORKER_UNIQ_N"],
 	"mining": "WORKER_UINIQ"	
 }
 ```
