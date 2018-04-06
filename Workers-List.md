@@ -51,4 +51,4 @@ Response JSON message example:
 ```
 
 * **uniq**- unique worker identificator on pool
-* **miningUniq**- identificator of mining configuration (you can get it from * [mining_list](https://github.com/Rom1kz/comining-api/wiki/Mining-List))
+* **miningUniq**- identificator of mining configuration (you can get it from [mining_list](https://github.com/Rom1kz/comining-api/wiki/Mining-List))
