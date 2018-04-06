@@ -7,7 +7,7 @@ Request JSON message:
 {
 	"method":"change_mining",
 	"workers": ["WORKER_UNIQ_1", "WORKER_UNIQ_2",...., "WORKER_UNIQ_N"],
-	"mining": "WORKER_UINIQ"	
+	"mining": "WORKER_UNIQ"	
 }
 ```
 * **workers**- list of workers uniq (you can get it from [workers_list](https://github.com/Rom1kz/comining-api/wiki/Workers-List))
