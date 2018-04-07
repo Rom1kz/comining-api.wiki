@@ -1,5 +1,5 @@
 # API reference
-Firstly you need get API KEY from your comining.io account ptofile. 
+Firstly you need get API KEY from your comining.io account profile. 
 
 Request url format is https://api.comining.io/?key=[YOUR_API_KEY]. Use http POST request with JSON body.
 
