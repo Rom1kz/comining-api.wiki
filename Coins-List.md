@@ -1,5 +1,5 @@
 # Coins List
-Return all avaialble coins on th pool
+Return all available coins on th pool
 
 Request JSON message:
 ```
