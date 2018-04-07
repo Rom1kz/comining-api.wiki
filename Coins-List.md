@@ -30,7 +30,7 @@ Response JSON message example:
 		"blockRevenueUsd": "1.9",
 		"profit": {
 			"hashrate": 1000000000,
-			"minutes": 1440
+			"minutes": 1440,
 		}
 	}]
 }
