@@ -31,6 +31,8 @@ Response JSON message example:
 		"profit": {
 			"hashrate": 1000000000,
 			"minutes": 1440,
+			"coins":38.1,
+			"revenue_usd":23.42
 		}
 	}]
 }
