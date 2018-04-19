@@ -1,6 +1,6 @@
 # Change Mining
 
-You can use this method wor change mining configurations for your workers on the pool
+You can use this method for change mining configurations for your workers on the pool
 
 Request JSON message:
 ```
