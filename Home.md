@@ -21,7 +21,6 @@ Response JSON format
 ```
 
 **NOTE**
-
 Make sure you using valid UserAgent header string in the requests. You may get error 403 from CloudFlare otherwise.
 
 
