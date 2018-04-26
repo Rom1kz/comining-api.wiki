@@ -20,6 +20,11 @@ Response JSON format
 }
 ```
 
+**NOTE**
+
+Make sure you using valid UserAgent header string in the requests. You may get error 403 from CloudFlare otherwise.
+
+
 ## Available Methods
 
 * [coins_list](https://github.com/Rom1kz/comining-api/wiki/Coins-List)
