@@ -52,3 +52,9 @@ Response JSON message example:
 
 * **uniq**- unique worker identificator on pool
 * **miningUniq**- identificator of mining configuration (you can get it from [mining_list](https://github.com/Rom1kz/comining-api/wiki/Mining-List))
+
+
+Example
+```
+curl -d '{"method":"workers_list"}' -H 'Content-Type: application/json' -X POST 'https://api.comining.io/?key=YOUR_KEY'
+```
