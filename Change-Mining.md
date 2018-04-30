@@ -23,5 +23,5 @@ Response JSON message example:
 
 Example:
 ```
-curl -d '{"id":0,"jsonrpc":"2.0","method": "change_mining", "workers": ["WORKER_UNIQ_1"], "mining": "MINING_UNIQ"}' -H 'Content-Type: application/json' -X POST 'https://api.comining.io/?key=YOUR_KEY'
+curl -d '{"method": "change_mining", "workers": ["WORKER_UNIQ_1"], "mining": "MINING_UNIQ"}' -H 'Content-Type: application/json' -X POST 'https://api.comining.io/?key=YOUR_KEY'
 ```
