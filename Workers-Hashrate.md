@@ -1,6 +1,6 @@
 # Workers Hashrate
 
-Disaplay workers statisric every 5 min step
+Display workers statisric every 5 min step
 
 Request JSON message:
 ```
