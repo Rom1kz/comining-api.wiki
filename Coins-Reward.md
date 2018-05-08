@@ -29,7 +29,7 @@ Response JSON message example:
 			"reward24h_usd": 10.7279745113049,
 			"reward24h_btc": 114632
 		}
-	},
+	}]
 
 }
 ```
