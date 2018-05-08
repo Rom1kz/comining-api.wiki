@@ -27,6 +27,7 @@ Make sure you using valid UserAgent header string in the requests. You may get e
 ## Available Methods
 
 * [coins_list](https://github.com/Rom1kz/comining-api/wiki/Coins-List)
+* [coins_reward](https://github.com/Rom1kz/comining-api/wiki/Coins-Reward)
 * [blocks_list](https://github.com/Rom1kz/comining-api/wiki/Last-Blocks)
 * [workers_summary](https://github.com/Rom1kz/comining-api/wiki/Workers-Summary)
 * [workers_hashrate](https://github.com/Rom1kz/comining-api/wiki/_new)
