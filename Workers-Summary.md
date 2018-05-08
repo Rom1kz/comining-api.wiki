@@ -18,7 +18,7 @@ Response JSON message example:
 		"coinAlgo": "ETHASH",
 		"coinIconUrl": "http://comining.io/img/etp.png",
 		"workers": "21",
-		"workersOffline": "21",
+		"workersOffline": "0",
 		"workersHashrate": "5152098449"
 	}]
 }
