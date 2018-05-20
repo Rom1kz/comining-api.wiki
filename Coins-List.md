@@ -18,7 +18,7 @@ Response JSON message example:
 		"coinIconUrl": "http://comining.io/img/etp.png",
 		"siteUrl": "https://mvs.org/",
 		"pendingBlockNumber": 1070814,
-		"active": false,
+		"active": true,
 		"workersCount": "0",
 		"workersHashrate": "0",
 		"blockTime": "32.8",
