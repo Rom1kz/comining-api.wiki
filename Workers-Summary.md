@@ -1,6 +1,6 @@
 # Workers Summary
 
-Disaplay summary information about workers, grouped by coins
+Display summary information about workers, grouped by coins
 
 Request JSON message:
 ```
