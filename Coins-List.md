@@ -33,6 +33,14 @@ Response JSON message example:
 			"minutes": 1440,
 			"coins":38.1,
 			"revenue_usd":23.42
+		},
+		"workers": {
+			"workers_solo": 11,
+			"hashrate_solo": 2330542441,
+			"workers_pplnt": 1,
+			"hashrate_pplnt": 84089713,
+			"workers_grouped": 4,
+			"hashrate_grouped": 450031575
 		}
 	}]
 }
