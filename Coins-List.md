@@ -19,8 +19,8 @@ Response JSON message example:
 		"siteUrl": "https://mvs.org/",
 		"pendingBlockNumber": 1070814,
 		"active": true,
-		"workersCount": "0",
-		"workersHashrate": "0",
+		"workersCount": "16",
+		"workersHashrate": "2864663729",
 		"blockTime": "32.8",
 		"networkDifficulty": "6043518348226",
 		"networkHashrate": "184029181490",
@@ -45,3 +45,4 @@ Response JSON message example:
 	}]
 }
 ```
+NOTE Fields workersCount and workersHashrate are deprecated and may be removed
