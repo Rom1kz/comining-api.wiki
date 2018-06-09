@@ -45,4 +45,4 @@ Response JSON message example:
 	}]
 }
 ```
-NOTE Fields workersCount and workersHashrate are deprecated and may be removed
+**NOTE** Fields **workersCount **and **workersHashrate **are deprecated and may be removed
