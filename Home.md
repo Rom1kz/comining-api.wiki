@@ -1,4 +1,15 @@
 # API reference
+
+
+
+# !!!
+# THIS API IS DEPRECATED, USE API v2 INSTEAD 
+https://github.com/Rom1kz/gtpool-api/wiki/API-v2-reference
+# !!!
+
+
+
+
 Firstly you need get API KEY from your comining.io account profile. 
 
 Request url format is https://api.comining.io/?key=[YOUR_API_KEY]. Use http POST request with JSON body.
