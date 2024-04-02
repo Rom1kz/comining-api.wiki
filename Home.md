@@ -2,10 +2,10 @@
 
 
 
-# !!!
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 # THIS API IS DEPRECATED, USE API v2 INSTEAD 
 https://github.com/Rom1kz/gtpool-api/wiki/API-v2-reference
-# !!!
+# !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 
 
 
